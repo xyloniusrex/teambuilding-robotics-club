@@ -1,0 +1,42 @@
+UPT Robotics Club — bridge-building workshop, 5 Dec 2026
+Sony A7 II (ILCE-7M2), 144 frames, shot 16:9 in camera.
+
+FOLDERS
+  good/        37 raws — strongest as pictures and as moments
+  usable/      75 raws — solid, worth keeping
+  better-not/  32 raws — out of focus, too dark/cluttered, or redundant duplicates
+  export/edited/{good,usable}     JPEG, developed + graded
+  export/unedited/{good,usable}   JPEG, straight raw conversion, same crop
+
+EDIT APPLIED (edited exports only)
+  16:9 centre crop matching the in-camera framing; EXIF rotation applied
+  adaptive exposure lift (night/campfire frames keep their mood)
+  S-curve contrast, chroma noise reduction, +12% saturation, capture sharpening
+
+GOOD (37)
+    LEV00001   LEV00003   LEV00005   LEV00012   LEV00017   LEV00035   LEV00040   LEV00041   LEV00043  
+   LEV00047   LEV00048   LEV00054   LEV00056   LEV00061   LEV00064   LEV00066   LEV00067   LEV00071   
+  LEV00073   LEV00074   LEV00075   LEV00085   LEV00086   LEV00088   LEV00092   LEV00095   LEV00102   
+  LEV00106   LEV00116   LEV00120   LEV00124   LEV00128   LEV00142   LEV00149   LEV00151   LEV00153   
+  LEV00156
+
+USABLE (75)
+    LEV00002   LEV00004   LEV00006   LEV00007   LEV00009   LEV00010   LEV00011   LEV00013   LEV00014  
+   LEV00015   LEV00016   LEV00018   LEV00019   LEV00020   LEV00025   LEV00027   LEV00029   LEV00030   
+  LEV00031   LEV00032   LEV00038   LEV00039   LEV00042   LEV00044   LEV00045   LEV00046   LEV00049   
+  LEV00050   LEV00053   LEV00055   LEV00057   LEV00058   LEV00059   LEV00060   LEV00062   LEV00063   
+  LEV00065   LEV00068   LEV00069   LEV00070   LEV00076   LEV00077   LEV00079   LEV00081   LEV00083   
+  LEV00084   LEV00087   LEV00091   LEV00093   LEV00100   LEV00101   LEV00103   LEV00107   LEV00108   
+  LEV00113   LEV00114   LEV00118   LEV00119   LEV00123   LEV00125   LEV00127   LEV00129   LEV00130   
+  LEV00133   LEV00135   LEV00136   LEV00137   LEV00140   LEV00141   LEV00145   LEV00146   LEV00147   
+  LEV00148   LEV00150   LEV00152
+
+BETTER-NOT (32)
+    LEV00008   LEV00021   LEV00022   LEV00023   LEV00024   LEV00026   LEV00028   LEV00033   LEV00034  
+   LEV00036   LEV00037   LEV00051   LEV00052   LEV00072   LEV00078   LEV00080   LEV00082   LEV00089   
+  LEV00090   LEV00094   LEV00105   LEV00110   LEV00111   LEV00112   LEV00117   LEV00122   LEV00132   
+  LEV00134   LEV00139   LEV00144   LEV00154   LEV00155
+
+  reasons: 139/144/154/155 out of focus; 22/23/24/26/28/33/34/36/37/51/72/78/80/82/89/90/94
+  cluttered or subjectless table+hands frames; 8/21/52/134 weak framing;
+  105/110/111/112/117/122/132 near-identical repeats of the load-test still life (best kept: 100, 127, 128).

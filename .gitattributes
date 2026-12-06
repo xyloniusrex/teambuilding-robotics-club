@@ -1,0 +1,10 @@
+# Camera originals and exports are already-compressed binaries:
+# skip delta compression so packing stays fast and the pack doesn't balloon.
+*.ARW binary -delta
+*.jpg binary -delta
+*.JPG binary -delta
+*.jpg filter=lfs diff=lfs merge=lfs -text
+*.JPG filter=lfs diff=lfs merge=lfs -text
+*.ARW filter=lfs diff=lfs merge=lfs -text
+*.MP4 filter=lfs diff=lfs merge=lfs -text
+*.THM filter=lfs diff=lfs merge=lfs -text
